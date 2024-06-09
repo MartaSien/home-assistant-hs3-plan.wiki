@@ -1,1 +1,0 @@
-[Update website](https://github.com/MartaSien/home-assistant-hs3-plan/blob/main/.github/workflows/update-website.yml) - action to trigger python script to generate an updated version of the website hosted in this repository
